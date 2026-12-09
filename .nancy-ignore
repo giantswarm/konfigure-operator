@@ -1,2 +1,4 @@
 CVE-2026-41579 until=2026-12-30 # golang/github.com/opencontainers/runc@v1.2.9
 CVE-2026-128100 until=2026-12-18 # github.com/hashicorp/vault/api@v1.20.0 since=2026-11-18
+CVE-2026-124275 until=2027-01-08 # k8s.io/client-go@v0.34.3 since=2026-12-09
+CVE-2026-126533 until=2027-01-08 # k8s.io/client-go@v0.34.3 since=2026-12-09
