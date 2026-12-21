@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Security
+
+- Update `github.com/hashicorp/vault/api` to v1.23.0 (CVE-2026-128100).
+
 ## [1.4.0] - 2026-11-25
 
 ### Security
